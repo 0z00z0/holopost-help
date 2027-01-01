@@ -1,0 +1,12 @@
+/* One muted colour per section (--sec), the same in menu, cards and drawings. */
+:root { --sl-color-accent-low: #dfe6ee; --sl-color-accent: #44617f; --sl-color-accent-high: #22364c; }
+:root[data-theme='dark'] { --sl-color-accent-low: #223140; --sl-color-accent: #6d8aa8; --sl-color-accent-high: #cbd9e8; }
+.content-panel h1#_top { border-inline-start: .3em solid var(--sec, var(--sl-color-accent)); padding-inline-start: .4em; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: 1rem; }
+.cards a { display: block; margin: 0 !important; padding: 1rem; border: 1px solid var(--sl-color-gray-5); border-top: .3rem solid var(--sec); border-radius: .5rem; text-decoration: none; color: var(--sl-color-text); }
+.cards a:hover { border-color: var(--sec); }
+.cards svg { width: 1.75rem; height: 1.75rem; fill: none; stroke: var(--sec); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.cards b { display: block; margin: 0; color: var(--sl-color-white); }
+.cards span { display: block; margin: 0; font-size: .9em; }
+.shot { border: 1px solid var(--sl-color-gray-5); border-radius: .5rem; }
+.sidebar-content .top-level > li { border-inline-start: .25rem solid var(--bar, transparent); padding-inline-start: .35rem; }
