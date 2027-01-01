@@ -109,6 +109,112 @@ Under **Modules** in the settings you can disable contacts, tasks or chat, for i
 ## Extra tools {#extra}
 **Extra tools** holds functions such as Bcc, formatting, folder options and diagnostics. Turn on the groups you need.
 
+@@ tips | Tips | Short tips on features that are easy to miss
+The same tips appear in the empty panes of the application.
+
+@@ tips/e-post | Tips: Mail | Events, tickets and chat view
+## The mail knows when it happens {#mailEvent}
+:::note
+Requires [AI help](@ki/sla-pa) to be turned on.
+:::
+
+When Holopost finds a coming event in a recent message addressed to the account, a line appears at the top of the message. Select **Add to calendar**. A date in the text is not always enough. Mailing-list messages need a known booking. See [Events in mail](@e-post/avtaler-fra-epost#event).
+
+## The ticket finds its event {#ticket}
+:::note
+Requires [AI help](@ki/sla-pa) to be turned on.
+:::
+
+Open the mail with the ticket. If the event is already in the calendar, select **Add the ticket to it**. Otherwise the button has another name, for example **Add to calendar**.
+
+## Several messages, one event {#manyMails}
+:::note
+Requires [AI help](@ki/sla-pa) to be turned on.
+:::
+
+Select the messages and choose **Make calendar event** in the menu.
+
+## Mail as a chat {#asChat}
+Conversations open **As chat** by default. On a computer, turn the view off and on with **As chat** in the **View** menu. On a phone, switch between **As e-mail** and **As chat** in the menu. See [Read a message](@e-post/lese#view).
+
+@@ tips/kalender | Tips: Calendar | New events, tasks in the day and invitations
+## Draw the time, type, done {#drawTime}
+Open the day or week view.
+
+- Computer: Drag across the time, type a title and press `Enter`.
+- Phone: Hold on a time, drag, and type a title.
+
+## Tasks get room in the day {#taskTime}
+Right-click or hold a task and choose **Place in calendar**.
+
+## Follow without attending {#follow}
+Select **Follow** on an invitation. The meeting stays in the calendar as free time. Microsoft accounts do not have this choice. See [Invitations](@kalender/invitasjoner#answer).
+
+## Tickets where they are needed {#linked}
+:::note
+Requires [AI help](@ki/sla-pa) to be turned on.
+:::
+
+Open an event made from mail. **Mail and tickets** holds the messages behind it.
+
+@@ tips/oppgaver | Tips: Tasks | The quick entry line and today's list
+## Write the task as a sentence {#sentence}
+Type “Call the plumber tomorrow 14:00 #house” in the field above the task list. Date, time and tag are filled in. A new tag is created only after a question. The title field of a new task does not read the text. See [Write a task quickly](@oppgaver/lister#quick).
+
+## A list for today alone {#today}
+Right-click or hold a task and choose **Add to today**. The task then appears under **Today**.
+
+## End the day tidily {#endDay}
+Open **Today** and choose **Review the day** in the menu. See [Your day and time tracking](@oppgaver/dagen#review).
+
+@@ tips/chat | Tips: Chat | SMS, sending later and reminders
+## Text messages from the computer {#sms}
+Messages from your own Android phone appear on the computer, and replies are sent from the phone. The phone must be [connected](@chat/sms#setup).
+
+## Write now, send later {#later}
+Press **Attach and more** beside the message field and choose **Send later**. See [Send later](@chat/senere).
+
+## A reminder of a message {#remind}
+Right-click or hold the message and choose **Remind me**. The reminder becomes a task.
+
+@@ tips/kontakter | Tips: Contacts | New contacts, history and contact cards
+## The signature fills in the contact {#signature}
+Choose **New contact from sender**. Phone and company come from the signature. The place of the choice depends on the view:
+
+- As chat: Right-click or hold the message.
+- As e-mail, computer: Open **More actions**.
+- As e-mail, phone: The choice is not available. Switch to **As chat**.
+
+## Everything with one person {#history}
+Open a contact. **History** gathers what has been shared.
+
+## Hand over a contact card {#card}
+Open a contact and press **Send contact card with Hologram**. Requires a [connected device or friend](@hologram/enheter).
+
+@@ tips/hjelperen | Tips: The AI helper | Ask, take notes and undo
+:::note
+Requires [AI help](@ki/sla-pa) to be turned on.
+:::
+
+## The head at the top is the helper {#helper}
+Press the head at the top, then ask a question or give it a job. See [The AI helper](@ki/hjelperen).
+
+## Notes on a long message {#notes}
+Open the message and ask the helper: “Make notes on this message”.
+
+## Undo a whole job {#undoJob}
+After the helper has done a job with several steps, **Undo all** takes back the steps that can be undone.
+
+@@ tips/enheter | Tips: More devices | Clipboard, continuing and one-time codes
+## Copy here, paste there {#clipboard}
+Copy text on the computer and press `Ctrl`+`Alt`+`H`. The text lands on the clipboard of the last used device. The shortcut can be changed or removed, and the tip in the application shows the current keys. Without a shortcut, it shows no key. On Linux under Wayland, the shortcut may not work. See [Send between devices](@hologram/sende).
+
+## Continue on another device {#continue}
+Choose the device under **Devices** in Settings and press **Continue there with what is open here**.
+
+## The code comes to the computer {#codes}
+Turn on **One-time codes to the PC** for this device in Settings on the phone.
+
 @@ e-post | Mail | Read, write, sort and find
 Read and write mail from all your accounts.
 

@@ -13,6 +13,7 @@ const langs = [
 // Section: colour and line symbol.
 const sections = {
   'kom-i-gang': ['#5d7f6a', 'M12 3v12m0 0-4-4m4 4 4-4M4 21h16'],
+  tips: ['#806254', 'M5 4h6a3 3 0 0 1 1 2 3 3 0 0 1 1-2h6v15h-6l-1 1-1-1H5z'],
   'e-post': ['#47698a', 'M3 6h18v12H3zM3 7l9 7 9-7'],
   kalender: ['#8a6a4f', 'M4 6h16v14H4zM4 10h16M8 3v5M16 3v5'],
   kontakter: ['#6f5f86', 'M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21c0-4 4-6 8-6s8 2 8 6'],

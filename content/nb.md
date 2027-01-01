@@ -109,6 +109,112 @@ Under **Moduler** i innstillingene kan du deaktivere for eksempel kontakter, opp
 ## Ekstra verktøy {#extra}
 **Ekstra verktøy** samler funksjoner som blindkopi, formatering, mappevalg og diagnostikk. Slå på de gruppene du trenger.
 
+@@ tips | Tips | Korte tips om funksjoner det er lett å overse
+De samme tipsene vises i de tomme rutene i appen.
+
+@@ tips/e-post | Tips: E-post | Avtaler, billetter og chatvisning
+## E-posten vet når avtalen er {#mailEvent}
+:::note
+Krever at [KI-hjelp](@ki/sla-pa) er slått på.
+:::
+
+Finner Holopost en kommende avtale i en ny melding til kontoen, vises en linje øverst i meldingen. Velg **Legg til i kalenderen**. En dato i teksten er ikke alltid nok. I meldinger fra e-postlister kreves en kjent bestilling. Se [Avtaler i e-post](@e-post/avtaler-fra-epost#event).
+
+## Billetten finner avtalen sin {#ticket}
+:::note
+Krever at [KI-hjelp](@ki/sla-pa) er slått på.
+:::
+
+Åpne e-posten med billetten. Finnes avtalen allerede i kalenderen, velg **Legg billetten til den**. Ellers har knappen et annet navn, for eksempel **Legg til i kalenderen**.
+
+## Flere e-poster, én avtale {#manyMails}
+:::note
+Krever at [KI-hjelp](@ki/sla-pa) er slått på.
+:::
+
+Marker meldingene, og velg **Lag kalenderavtale** i menyen.
+
+## E-post som chat {#asChat}
+Samtaler vises **Som chat** fra start. På PC slås visningen av og på med **Som chat** i menyen **Visning**. På telefon byttes det i menyen mellom **Som e-post** og **Som chat**. Se [Lese en melding](@e-post/lese#view).
+
+@@ tips/kalender | Tips: Kalender | Nye avtaler, oppgaver i dagen og invitasjoner
+## Dra over tiden, skriv, ferdig {#drawTime}
+Åpne dag- eller ukevisningen.
+
+- PC: Dra over tiden, skriv en tittel og trykk `Enter`.
+- Telefon: Hold på et klokkeslett, dra, og skriv en tittel.
+
+## Oppgaver får plass i dagen {#taskTime}
+Høyreklikk eller hold på en oppgave, og velg **Plasser i kalenderen**.
+
+## Følg møtet uten å delta {#follow}
+Velg **Følg** i en invitasjon. Møtet blir i kalenderen som ledig tid. Microsoft-kontoer har ikke dette valget. Se [Invitasjoner](@kalender/invitasjoner#answer).
+
+## Billettene der de trengs {#linked}
+:::note
+Krever at [KI-hjelp](@ki/sla-pa) er slått på.
+:::
+
+Åpne en avtale laget fra e-post. **E-post og billetter** viser meldingene bak den.
+
+@@ tips/oppgaver | Tips: Oppgaver | Hurtiglinjen og dagens liste
+## Skriv oppgaven som en setning {#sentence}
+Skriv «Ring rørleggeren i morgen 14:00 #hus» i feltet over oppgavelisten. Dato, klokkeslett og stikkord fylles ut. Et nytt stikkord lages først etter et spørsmål. Tittelfeltet i en ny oppgave tolker ikke teksten. Se [Skrive en oppgave raskt](@oppgaver/lister#quick).
+
+## Dagens egen liste {#today}
+Høyreklikk eller hold på en oppgave, og velg **Legg til i dag**. Oppgaven står da under **I dag**.
+
+## Avslutt dagen ryddig {#endDay}
+Åpne **I dag**, og velg **Gå gjennom dagen** i menyen. Se [Dagen og tidtaking](@oppgaver/dagen#review).
+
+@@ tips/chat | Tips: Chat | SMS, senere sending og påminnelser
+## SMS fra PC-en {#sms}
+Meldinger fra egen Android-telefon vises på PC-en, og svar sendes fra telefonen. Telefonen må være [koblet til](@chat/sms#setup).
+
+## Skriv nå, send senere {#later}
+Trykk **Legg ved og mer** ved meldingsfeltet, og velg **Send senere**. Se [Sende senere](@chat/senere).
+
+## Påminnelse om en melding {#remind}
+Høyreklikk eller hold på meldingen, og velg **Lag påminnelse**. Påminnelsen blir en oppgave.
+
+@@ tips/kontakter | Tips: Kontakter | Nye kontakter, historikk og kontaktkort
+## Signaturen fyller ut kontakten {#signature}
+Velg **Ny kontakt fra avsender**. Telefon og firma hentes fra signaturen. Hvor valget ligger, kommer an på visningen:
+
+- Som chat: Høyreklikk eller hold på meldingen.
+- Som e-post, PC: Åpne **Flere handlinger**.
+- Som e-post, telefon: Valget finnes ikke. Bytt til **Som chat**.
+
+## Alt med én person {#history}
+Åpne en kontakt. **Historikk** samler det som er delt.
+
+## Gi videre et kontaktkort {#card}
+Åpne en kontakt, og trykk **Send kontaktkort med Hologram**. Krever en [tilkoblet enhet eller venn](@hologram/enheter).
+
+@@ tips/hjelperen | Tips: KI-hjelperen | Spørre, lage notater og angre
+:::note
+Krever at [KI-hjelp](@ki/sla-pa) er slått på.
+:::
+
+## Hodet øverst er hjelperen {#helper}
+Trykk på hodet øverst, og still et spørsmål eller gi en jobb. Se [KI-hjelperen](@ki/hjelperen).
+
+## Notater til lange e-poster {#notes}
+Åpne meldingen, og be hjelperen: «Lag notater til denne meldingen».
+
+## Angre hele jobben {#undoJob}
+Har hjelperen gjort en jobb med flere trinn, tar **Angre alle** tilbake trinnene som kan angres.
+
+@@ tips/enheter | Tips: Flere enheter | Utklippstavle, fortsettelse og engangskoder
+## Kopier her, lim inn der {#clipboard}
+Kopier tekst på PC-en, og trykk `Ctrl`+`Alt`+`H`. Teksten havner på utklippstavlen til enheten som ble brukt sist. Snarveien kan endres eller fjernes, og tipset viser tasten som gjelder. Uten snarvei vises ingen tast. I Linux med Wayland er det ikke sikkert at snarveien virker. Se [Sende mellom enheter](@hologram/sende).
+
+## Fortsett på en annen enhet {#continue}
+Velg enheten under **Enheter** i innstillingene, og trykk **Fortsett der med det som er åpent her**.
+
+## Koden kommer til PC-en {#codes}
+Slå på **Engangskoder til PC-en** for denne enheten i innstillingene på telefonen.
+
 @@ e-post | E-post | Lese, skrive, sortere og finne igjen
 Her leser og skriver du e-post fra alle kontoene.
 
