@@ -3,12 +3,11 @@
 //   node scripts/shots.mjs --profile <folder>                (uses a running demo profile and leaves it)
 import { execFileSync } from 'node:child_process';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 
 const [a, b] = process.argv.slice(2);
 const tool = (...args) => execFileSync('node', [join(resolve(a), 'scripts/demo/profile.mjs'), ...args], { encoding: 'utf8' });
-const folder = a === '--profile' ? b : JSON.parse(tool('create', '--exe', resolve(b), '--root', join(tmpdir(), 'holopost-shots'))).folder;
+const folder = a === '--profile' ? b : JSON.parse(tool('create', '--exe', resolve(b), '--root', resolve('.shots'))).folder;
 
 const { port } = JSON.parse(readFileSync(join(folder, 'profile.json'), 'utf8'));
 const target = (await (await fetch(`http://localhost:${port}/json`)).json()).find((t) => t.type === 'page' && !t.url.endsWith('/preview'));
