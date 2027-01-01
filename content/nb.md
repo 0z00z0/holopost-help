@@ -625,7 +625,7 @@ Velg **Send senere** og et tidspunkt. Enheten må være på og ha nett da.
 Velg **Endre tidspunkt**, **Send nå** eller **Avbryt sending**.
 
 ## Påminnelse om en melding {#reminder}
-Velg **Påminn meg**. Påminnelsen blir en oppgave.
+Velg **Lag påminnelse**. Påminnelsen blir en oppgave.
 
 @@ chat/sms | SMS | Tekstmeldinger fra PC-en | tekstmelding rcs
 ## Hva som må være koblet til {#setup}
@@ -730,7 +730,7 @@ En forespørsel om flere ting blir en jobb i **Arbeidsliste**, med en knapp for 
 **Notater til meldingen** oppsummerer hva den ber om.
 
 ## Angre det hjelperen gjorde {#undo}
-Velg **Angre alt**.
+Velg **Angre alle**.
 
 @@ ki/sortering | Sortering med KI | Prioritert, kategorier og søppelpost
 :::note
